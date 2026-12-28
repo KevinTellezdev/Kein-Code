@@ -1,23 +1,23 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Kein Code — Desarrollo Web Moderno en Colombia</title>
-  <meta name="description" content="Kein Code: desarrollo web profesional en Colombia. Páginas web modernas, rápidas y optimizadas que convierten visitas en clientes. HTML, CSS, JS, React.">
-  <meta name="keywords" content="desarrollo web Colombia, páginas web profesionales, diseño web, Kein Code, web developer Colombia, landing page">
+  <title>Kein Code — Creative Web Development</title>
+  <meta name="description" content="Kein Code: professional web development. Modern, fast and optimized websites that turn visitors into clients. HTML, CSS, JavaScript, React.">
+  <meta name="keywords" content="web development, professional websites, web design, Kein Code, web developer, landing page, Colombia">
   <meta name="author" content="Kein Code">
   <meta name="robots" content="index, follow">
-  <meta property="og:title" content="Kein Code — Desarrollo Web Profesional en Colombia">
-  <meta property="og:description" content="Diseño moderno, código limpio y resultados reales para tu negocio. Páginas web que convierten.">
+  <meta property="og:title" content="Kein Code — Professional Web Development">
+  <meta property="og:description" content="Modern design, clean code and real results for your business. Websites that convert.">
   <meta property="og:type" content="website">
   <meta property="og:image" content="images/logo.png">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Kein Code — Desarrollo Web">
-  <meta name="twitter:description" content="Páginas web modernas y profesionales en Colombia.">
+  <meta name="twitter:title" content="Kein Code — Web Development">
+  <meta name="twitter:description" content="Modern, professional websites.">
   <link rel="canonical" href="https://keincode.com">
   <link rel="icon" type="image/png" href="images/favicon.png">
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Syne:wght@700;800&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/styles.css">
   <script src="https://unpkg.com/three@0.158.0/build/three.min.js" defer></script>
 </head>
@@ -39,17 +39,20 @@
     <a href="mailto:keincodedev@gmail.com" class="nav-email">keincodedev@gmail.com</a>
     <div class="nav-right">
       <div class="nav-links">
-        <a href="#home" class="active nav-home-only">Inicio</a>
-        <a href="#about">Sobre Mí</a>
-        <a href="#projects">Proyectos</a>
-        <a href="#contact">Contacto</a>
+        <a href="#home" class="active nav-home-only" data-i18n="nav.home">Home</a>
+        <a href="#about" data-i18n="nav.about">About</a>
+        <a href="#projects" data-i18n="nav.projects">Projects</a>
+        <a href="#contact" data-i18n="nav.contact">Contact</a>
       </div>
+      <button class="lang-toggle" id="lang-toggle" type="button" aria-label="Change language / Cambiar idioma">
+        <span data-lang="en" class="active">EN</span><i>|</i><span data-lang="es">ES</span>
+      </button>
     </div>
   </nav>
 
   <!-- SOCIALES FIJOS PARA TODA LA PÁGINA -->
   <div class="hero-socials">
-    <a href="https://github.com/KevinTellezdev" target="_blank" rel="noopener noreferrer" title="GitHub">
+    <a href="https://github.com/ktellezinformatica-hue" target="_blank" rel="noopener noreferrer" title="GitHub">
       <svg viewBox="0 0 24 24" width="20" height="20"><path fill="#fff" d="M12 2C6.477 2 2 6.477 2 12c0 4.418 2.865 8.166 6.839 9.489.5.092.682-.217.682-.482 0-.237-.009-.868-.013-1.703-2.782.604-3.369-1.34-3.369-1.34-.454-1.154-1.11-1.462-1.11-1.462-.908-.62.069-.608.069-.608 1.003.07 1.531 1.03 1.531 1.03.892 1.529 2.341 1.087 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.11-4.555-4.943 0-1.091.39-1.984 1.029-2.683-.103-.253-.446-1.27.098-2.647 0 0 .84-.269 2.75 1.025A9.578 9.578 0 0112 6.836a9.59 9.59 0 012.504.337c1.909-1.294 2.747-1.025 2.747-1.025.546 1.377.202 2.394.1 2.647.64.699 1.028 1.592 1.028 2.683 0 3.842-2.339 4.687-4.566 4.935.359.309.678.919.678 1.852 0 1.336-.012 2.415-.012 2.743 0 .267.18.578.688.48C19.138 20.163 22 16.418 22 12c0-5.523-4.477-10-10-10z"/></svg>
     </a>
     <a href="https://www.linkedin.com/in/ingkevintellez" target="_blank" rel="noopener noreferrer" title="LinkedIn">
@@ -58,7 +61,7 @@
     <a href="https://www.tiktok.com/@keincodestudio" target="_blank" rel="noopener noreferrer" title="TikTok">
       <svg viewBox="0 0 24 24" width="20" height="20"><path fill="#fff" d="M16.5 2c.3 2.1 1.6 3.9 3.5 4.7v3a7.3 7.3 0 01-3.5-.9v6.7c0 3.6-2.9 6.5-6.5 6.5S3.5 19.1 3.5 15.5 6.4 9 10 9c.3 0 .6 0 .9.1v3.1a3.5 3.5 0 100 6.8c1.9 0 3.4-1.5 3.4-3.4V2h2.2z"/></svg>
     </a>
-    <a href="https://www.instagram.com/daviddeving?stkn=MW5tMjl4NHQ5bjdvag==" target="_blank" rel="noopener noreferrer" title="Instagram">
+    <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" title="Instagram">
       <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#fff" stroke-width="1.8"><rect x="2.5" y="2.5" width="19" height="19" rx="5"/><circle cx="12" cy="12" r="4.3"/><circle cx="17.4" cy="6.6" r="1.1" fill="#fff" stroke="none"/></svg>
     </a>
   </div>
@@ -69,29 +72,32 @@
       <div class="hero-inner">
 
         <div class="hero-text">
-          <div class="hero-badge split-text">Ingeniería y desarrollo web</div>
-          <h1 class="glitch-target" data-text="Desarrollo Web">
-            Desarrollo Web<br>
-            <span class="accent">Moderno &amp; Profesional</span>
+          <h1 class="glitch-target" data-text="Engineering" data-i18n-attr="data-text:hero.glitch" data-i18n-html="hero.title">
+            Engineering<br>&amp;&nbsp;<span class="accent">Web Development</span>
           </h1>
-          <p class="hero-sub">
-            <span id="typing-text"></span><span id="cursor">|</span>
-          </p>
-          <div class="hero-buttons">
-            <a href="#projects" class="btn-primary">Ver Proyectos</a>
-            <a href="#contact" class="btn-outline">Contáctame</a>
-          </div>
-          <div class="scroll-hint">
-            <span>Scroll</span>
-            <div class="scroll-hint-line"></div>
-          </div>
         </div>
 
-        <!-- AVATAR -->
+        <!-- AVATAR (al centro) -->
         <div class="hero-visual">
           <div class="avatar-wrap" id="avatar-wrap">
             <div class="avatar-glow"></div>
             <img src="images/avatar.png" alt="Avatar Kein Code" class="avatar-img">
+          </div>
+        </div>
+
+        <!-- LADO DERECHO: frase animada + botones -->
+        <div class="hero-side">
+          <div class="hero-kicker" data-i18n="hero.kicker">Creative Developer</div>
+          <p class="hero-sub">
+            <span id="typing-text"></span><span id="cursor">|</span>
+          </p>
+          <div class="hero-buttons">
+            <a href="#projects" class="btn-primary" data-i18n="hero.btn1">View Projects</a>
+            <a href="#contact" class="btn-outline" data-i18n="hero.btn2">Contact Me</a>
+          </div>
+          <div class="scroll-hint">
+            <span>Scroll</span>
+            <div class="scroll-hint-line"></div>
           </div>
         </div>
 
@@ -102,31 +108,54 @@
 
   <!-- ABOUT -->
   <section id="about">
+
+    <!-- INTRO: el avatar viaja hasta la izquierda al hacer scroll, y acá aparece el texto -->
+    <div class="about-intro" id="about-intro">
+      <div class="about-intro-spacer"></div>
+      <div class="about-intro-text">
+        <div class="about-intro-tag reveal" data-i18n="about.tag">About me</div>
+        <p class="about-intro-lead reveal" data-i18n="about.lead">I'm a web developer with a creative mindset and a passion for engineering. I'm inspired to explore new technologies, experiment with ideas, and find innovative ways to turn concepts into digital solutions.</p>
+      </div>
+    </div>
+
+    <!-- AVATAR SENTADO: el busto se transforma en el avatar trabajando (la animación la hace js/avatar-scroll.js) -->
+    <div class="que-hago" id="que-hago">
+      <div class="que-hago-pin">
+        <div class="que-hago-stage">
+          <img class="que-hago-static" src="images/avatar-sentado.jpg" alt="Avatar working on his laptop" data-i18n-attr="alt:seated.alt" loading="lazy">
+        </div>
+        <div class="que-hago-text">
+          <p data-i18n-html="seated.p1"><span class="hl">I develop</span> websites and web apps with HTML, CSS, JavaScript and React, with Node.js, PHP and Laravel behind the scenes, connected to databases like MySQL and MongoDB.</p>
+          <p data-i18n-html="seated.p2"><span class="hl">I design</span> modern, clear interfaces that look great on desktop and mobile, built so your business looks professional and your customers find what they're looking for.</p>
+        </div>
+      </div>
+    </div>
+
     <div class="section-inner">
-      <div class="section-tag reveal">Sobre Mí</div>
-      <h2 class="section-title reveal">Habilidades &amp;<br>Tecnologías</h2>
+      <div class="section-tag reveal" data-i18n="offer.tag">What I offer</div>
+      <h2 class="section-title reveal" data-i18n-html="offer.title">Skills &amp;<br>Technologies</h2>
       <div class="title-line reveal"></div>
       <div class="about-grid">
         <div class="about-card reveal" style="--delay:0ms">
           <div class="about-card-icon">⚡</div>
-          <h3>Desarrollo Rápido</h3>
-          <p>Entrego páginas web funcionales y optimizadas en tiempo récord sin sacrificar calidad ni diseño.</p>
+          <h3 data-i18n="card1.t">Fast Development</h3>
+          <p data-i18n="card1.p">I deliver functional, optimized websites in record time without sacrificing quality or design.</p>
         </div>
         <div class="about-card reveal" style="--delay:100ms">
           <div class="about-card-icon">🎨</div>
-          <h3>Diseño que Convierte</h3>
-          <p>Cada pixel tiene un propósito. Diseño interfaces que guían al usuario hacia la acción que tu negocio necesita.</p>
+          <h3 data-i18n="card2.t">Design That Converts</h3>
+          <p data-i18n="card2.p">Every pixel has a purpose. I design interfaces that guide users toward the action your business needs.</p>
         </div>
         <div class="about-card reveal" style="--delay:200ms">
           <div class="about-card-icon">📱</div>
-          <h3>100% Responsive</h3>
-          <p>Tu web se ve perfecta en cualquier dispositivo. Mobile-first es el estándar, no una opción.</p>
+          <h3 data-i18n="card3.t">100% Responsive</h3>
+          <p data-i18n="card3.p">Your site looks perfect on any device. Mobile-first is the standard, not an option.</p>
         </div>
       </div>
 
       <!-- MY STACK — ESFERAS 3D CON FÍSICA -->
       <div class="stack-section reveal">
-        <div class="skills-title">Mi Stack Tecnológico</div>
+        <div class="skills-title" data-i18n="stack.title">My Tech Stack</div>
         <div class="skills-line"></div>
         <div class="stack-3d-wrap" id="stack-3d-wrap">
           <canvas id="stack-canvas"></canvas>
@@ -138,13 +167,13 @@
   <!-- PROJECTS -->
   <section id="projects">
     <div class="section-inner">
-      <div class="section-tag reveal">Portafolio</div>
-      <h2 class="section-title reveal">Proyectos</h2>
+      <div class="section-tag reveal" data-i18n="proj.tag">Portfolio</div>
+      <h2 class="section-title reveal" data-i18n="proj.title">Projects</h2>
       <div class="title-line reveal"></div>
 
       <!-- FILTROS -->
       <div class="filter-bar reveal">
-        <button class="filter-btn active" data-filter="all">Todos</button>
+        <button class="filter-btn active" data-filter="all" data-i18n="proj.all">All</button>
         <button class="filter-btn" data-filter="html">HTML / CSS</button>
         <button class="filter-btn" data-filter="js">JavaScript</button>
         <button class="filter-btn" data-filter="react">React</button>
@@ -156,13 +185,13 @@
         <a href="https://nivaltrade.netlify.app/" target="_blank" rel="noopener noreferrer" class="project-card" data-tags="html,js">
           <div class="project-img-wrap">
             <div class="project-iframe-frame"><iframe src="https://nivaltrade.netlify.app/" loading="lazy" tabindex="-1" title="Nivaltrade S.A.S" scrolling="no"></iframe></div>
-            <div class="project-img-overlay"><span>Ver proyecto →</span></div>
+            <div class="project-img-overlay"><span data-i18n="proj.view">View project →</span></div>
           </div>
           <div class="project-body">
             <div class="project-tags"><span class="project-tag">HTML</span><span class="project-tag">CSS</span><span class="project-tag">JS</span></div>
             <h3>Nivaltrade S.A.S</h3>
-            <p>Web corporativa para empresa de transporte. Responsive y optimizada para SEO.</p>
-            <div class="project-link">Ver proyecto →</div>
+            <p data-i18n="p1.d">Corporate website for a transport company. Responsive and SEO-optimized.</p>
+            <div class="project-link" data-i18n="proj.view">View project →</div>
           </div>
         </a>
 
@@ -170,13 +199,13 @@
         <a href="https://sertecomsas.netlify.app/" target="_blank" rel="noopener noreferrer" class="project-card" data-tags="html,js">
           <div class="project-img-wrap">
             <div class="project-iframe-frame"><iframe src="https://sertecomsas.netlify.app/" loading="lazy" tabindex="-1" title="SERTECOM" scrolling="no"></iframe></div>
-            <div class="project-img-overlay"><span>Ver proyecto →</span></div>
+            <div class="project-img-overlay"><span data-i18n="proj.view">View project →</span></div>
           </div>
           <div class="project-body">
             <div class="project-tags"><span class="project-tag">HTML</span><span class="project-tag">CSS</span><span class="project-tag">JS</span></div>
             <h3>SERTECOM</h3>
-            <p>Landing para empresa tech en Zipaquirá. Diseño oscuro con integración WhatsApp.</p>
-            <div class="project-link">Ver proyecto →</div>
+            <p data-i18n="p2.d">Landing page for a tech company in Zipaquirá. Dark design with WhatsApp integration.</p>
+            <div class="project-link" data-i18n="proj.view">View project →</div>
           </div>
         </a>
 
@@ -185,9 +214,9 @@
           <div class="project-img-wrap"><div class="project-img-placeholder">🧹</div></div>
           <div class="project-body">
             <div class="project-tags"><span class="project-tag">HTML</span><span class="project-tag">CSS</span><span class="project-tag">JS</span></div>
-            <h3>Empresa de Aseo</h3>
-            <p>Sitio web para empresa de limpieza. Catálogo de servicios y botón WhatsApp.</p>
-            <div class="project-link">En desarrollo →</div>
+            <h3 data-i18n="p3.t">Cleaning Company</h3>
+            <p data-i18n="p3.d">Website for a cleaning company. Service catalog and WhatsApp button.</p>
+            <div class="project-link" data-i18n="proj.dev">In development →</div>
           </div>
         </div>
 
@@ -196,9 +225,9 @@
           <div class="project-img-wrap"><div class="project-img-placeholder">🛒</div></div>
           <div class="project-body">
             <div class="project-tags"><span class="project-tag">React</span><span class="project-tag">Node.js</span></div>
-            <h3>Tienda Online</h3>
-            <p>E-commerce con carrito, pasarela de pagos y panel de administración.</p>
-            <div class="project-link">Próximamente →</div>
+            <h3 data-i18n="p4.t">Online Store</h3>
+            <p data-i18n="p4.d">E-commerce with cart, payment gateway and admin panel.</p>
+            <div class="project-link" data-i18n="proj.soon">Coming soon →</div>
           </div>
         </div>
 
@@ -207,9 +236,9 @@
           <div class="project-img-wrap"><div class="project-img-placeholder">📊</div></div>
           <div class="project-body">
             <div class="project-tags"><span class="project-tag">React</span><span class="project-tag">MySQL</span></div>
-            <h3>Dashboard Admin</h3>
-            <p>Panel de control con gráficas, gestión de usuarios y reportes en tiempo real.</p>
-            <div class="project-link">Próximamente →</div>
+            <h3 data-i18n="p5.t">Admin Dashboard</h3>
+            <p data-i18n="p5.d">Control panel with charts, user management and real-time reports.</p>
+            <div class="project-link" data-i18n="proj.soon">Coming soon →</div>
           </div>
         </div>
 
@@ -217,10 +246,10 @@
         <div class="project-card project-hidden dashed-card" data-tags="all">
           <div class="project-img-wrap"><div class="project-img-placeholder">✨</div></div>
           <div class="project-body">
-            <div class="project-tags"><span class="project-tag">Tu idea</span></div>
-            <h3>Tu proyecto aquí</h3>
-            <p>¿Tienes una idea? Construyamos juntos tu presencia digital.</p>
-            <div class="project-link">Contáctame →</div>
+            <div class="project-tags"><span class="project-tag" data-i18n="p6.tag">Your idea</span></div>
+            <h3 data-i18n="p6.t">Your project here</h3>
+            <p data-i18n="p6.d">Got an idea? Let's build your digital presence together.</p>
+            <div class="project-link" data-i18n="p6.link">Contact me →</div>
           </div>
         </div>
 
@@ -229,66 +258,11 @@
       <!-- VER MÁS -->
       <div class="ver-mas-wrap">
         <button class="ver-mas-btn" id="ver-mas-btn" onclick="toggleProjects()">
-          <span id="ver-mas-text">Ver más proyectos</span>
+          <span id="ver-mas-text">See more projects</span>
           <svg id="ver-mas-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><polyline points="6 9 12 15 18 9"/></svg>
         </button>
       </div>
 
-    </div>
-  </section>
-
-  <!-- PROCESO (nueva sección) -->
-  <section id="process">
-    <div class="section-inner">
-      <div class="section-tag reveal">Cómo Trabajo</div>
-      <h2 class="section-title reveal">El Proceso</h2>
-      <div class="title-line reveal"></div>
-
-      <div class="process-timeline reveal">
-        <!-- SVG línea animada -->
-        <svg class="process-svg" viewBox="0 0 900 10" preserveAspectRatio="none">
-          <line id="process-line" x1="0" y1="5" x2="900" y2="5" stroke="#ff0033" stroke-width="2" stroke-dasharray="900" stroke-dashoffset="900"/>
-        </svg>
-
-        <div class="process-steps">
-          <div class="process-step" data-step="1">
-            <div class="step-circle">
-              <span class="step-num">01</span>
-            </div>
-            <div class="step-content">
-              <h3>Consulta</h3>
-              <p>Me contás tu idea, tu negocio y qué necesitás. Sin costo, sin compromisos.</p>
-            </div>
-          </div>
-          <div class="process-step" data-step="2">
-            <div class="step-circle">
-              <span class="step-num">02</span>
-            </div>
-            <div class="step-content">
-              <h3>Diseño</h3>
-              <p>Creo el boceto visual de tu web. Lo revisamos juntos hasta que quede perfecto.</p>
-            </div>
-          </div>
-          <div class="process-step" data-step="3">
-            <div class="step-circle">
-              <span class="step-num">03</span>
-            </div>
-            <div class="step-content">
-              <h3>Desarrollo</h3>
-              <p>Codifico tu web con las mejores tecnologías. Responsive, rápida y optimizada.</p>
-            </div>
-          </div>
-          <div class="process-step" data-step="4">
-            <div class="step-circle">
-              <span class="step-num">04</span>
-            </div>
-            <div class="step-content">
-              <h3>Entrega</h3>
-              <p>Tu web en vivo con dominio, hosting y soporte post-lanzamiento incluido.</p>
-            </div>
-          </div>
-        </div>
-      </div>
     </div>
   </section>
 
@@ -297,25 +271,25 @@
     <div class="section-inner">
       <div class="contact-inner">
         <div class="contact-left reveal-left">
-          <div class="section-tag">Contacto</div>
-          <h2 class="section-title">Trabajemos<br>Juntos</h2>
+          <div class="section-tag" data-i18n="ct.tag">Contact</div>
+          <h2 class="section-title" data-i18n-html="ct.title">Let's Work<br>Together</h2>
           <div class="title-line"></div>
-          <p>¿Quieres una página web profesional para tu negocio? Cuéntame tu idea y te doy una propuesta sin costo.</p>
+          <p data-i18n="ct.p">Want a professional website for your business? Tell me your idea and I'll send you a free proposal.</p>
         </div>
         <div class="contact-form reveal-right">
           <div class="form-group">
-            <input type="text" id="form-name" placeholder="Tu nombre">
+            <input type="text" id="form-name" placeholder="Your name" data-i18n-attr="placeholder:ct.name">
           </div>
           <div class="form-group">
-            <input type="email" id="form-email" placeholder="Tu correo electrónico">
+            <input type="email" id="form-email" placeholder="Your email" data-i18n-attr="placeholder:ct.email">
           </div>
           <div class="form-group">
-            <input type="text" id="form-subject" placeholder="Asunto">
+            <input type="text" id="form-subject" placeholder="Subject" data-i18n-attr="placeholder:ct.subject">
           </div>
           <div class="form-group">
-            <textarea id="form-msg" placeholder="Cuéntame sobre tu proyecto..."></textarea>
+            <textarea id="form-msg" placeholder="Tell me about your project..." data-i18n-attr="placeholder:ct.msg"></textarea>
           </div>
-          <button class="btn-send" onclick="sendWA()">Enviar por WhatsApp 🚀</button>
+          <button class="btn-send" onclick="sendWA()" data-i18n="ct.send">Send via WhatsApp 🚀</button>
         </div>
       </div>
     </div>
@@ -325,13 +299,21 @@
   <footer><span>Kein Code</span> &copy; 2026</footer>
 
   <!-- WHATSAPP FLOAT -->
-  <a href="https://wa.me/573243965891?text=Hola%20quiero%20una%20página%20web" target="_blank" rel="noopener noreferrer" class="wa-float" title="WhatsApp">
+  <a href="https://wa.me/573243965891?text=Hi%2C%20I%20want%20a%20website" data-i18n-attr="href:wa.float" target="_blank" rel="noopener noreferrer" class="wa-float" title="WhatsApp">
     <svg viewBox="0 0 32 32" width="30" height="30" fill="none">
       <path fill="#fff" d="M16 3C9 3 3.3 8.7 3.3 15.7c0 2.2.6 4.4 1.7 6.3L3 29l7.2-1.9c1.8 1 3.7 1.5 5.8 1.5 7 0 12.7-5.7 12.7-12.7S23 3 16 3zm6.5 17.4c-.3.8-1.5 1.5-2.1 1.6-.5.1-1.2.1-1.9-.1-.4-.1-1-.3-1.7-.6-3-1.3-5-4.3-5.1-4.5-.1-.2-1.1-1.4-1.1-2.7s.7-1.9 1-2.2c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.8 2c.1.2 0 .4-.1.6l-.4.5c-.1.1-.3.3-.1.6.7 1.2 1.5 2 2.6 2.6.3.2.5 0 .6-.1l.5-.6c.2-.2.3-.2.6-.1l2 .9c.2.1.4.2.4.4z"/>
     </svg>
   </a>
 
+  <!-- AVATAR SENTADO (capa fija; se muestra al bajar a "Qué hago") -->
+  <div class="avatar-seated" id="avatar-seated" aria-hidden="true">
+    <div class="avatar-seated-glow"></div>
+    <img src="images/avatar-sentado.jpg" alt="" width="1164" height="1351">
+  </div>
+
+  <script src="js/i18n.js"></script>
   <script src="js/script.js"></script>
+  <script src="js/avatar-scroll.js"></script>
   <script src="js/stack-3d.js" defer></script>
 </body>
 </html>
